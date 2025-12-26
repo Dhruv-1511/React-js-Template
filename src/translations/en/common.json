@@ -1,0 +1,79 @@
+{
+  "messages": {
+    "email": "Email must be a valid email",
+    "emailRequired": "Email is required",
+    "password": "Password must be at least 8 characters",
+    "passwordMin": "Password must be at least 8 characters",
+    "passwordUppercase": "Password must contain at least one uppercase letter",
+    "passwordLowercase": "Password must contain at least one lowercase letter",
+    "passwordNumber": "Password must contain at least one number",
+    "passwordSpecialChar": "Password must contain at least one special character",
+    "passwordRequired": "Password is required",
+    "loginSuccess": "Login successful!",
+    "somethingWentWrong": "Something went wrong",
+    "loginFailed": "Login failed"
+  },
+  "home": {
+    "title": "Welcome to React + shadcn/ui + Tailwind CSS",
+    "description": "This is a sample page built with React 18.3.1 and Tailwind CSS 3.4.17. It uses components from shadcn/ui. You can download and use the shadcn/ui components you need by following the reference link below and integrating them into your project.",
+    "description2": "We've added localization to the project, allowing you to view the same page in multiple languages. You can also add custom strings as needed in the common.json file located in the translations folder.",
+    "description3": "We've also added a router and build initial proccess.",
+    "link": "Link"
+  },
+  "navbar": {
+    "home": "Home",
+    "commonTextDemo": "CommonText Demo",
+    "textFieldDemo": "TextField Demo",
+    "logout": "Logout"
+  },
+  "commonTextDemo": {
+    "title": "CommonText Component Examples",
+    "basicExamples": "Basic Examples",
+    "defaultText": "Default Text",
+    "coloredText": "Colored Text",
+    "largeBoldText": "Large Bold Text",
+    "interactiveExamples": "Interactive Examples",
+    "clickableText": "Clickable Text",
+    "hoverableText": "Hoverable Text",
+    "alignmentExamples": "Alignment Examples",
+    "leftAlignedText": "Left Aligned Text",
+    "rightAlignedText": "Right Aligned Text",
+    "centerAlignedText": "Center Aligned Text",
+    "lineClamping": "Line Clamping",
+    "lineClamp1": "This is a single line text that will be truncated if it's too long. It demonstrates the line clamping feature.",
+    "lineClamp2": "This is a two line text that will be truncated if it's too long. It demonstrates the line clamping feature. This text should be long enough to show the truncation effect.",
+    "cardExamples": "Card Examples",
+    "cardTitle": "Card Title",
+    "cardDescription": "This is a card description that demonstrates how the CommonText component can be used in a card layout. It shows the combination of different text styles and spacing."
+  },
+  "textFieldDemo": {
+    "title": "TextField Demo"
+  },
+  "dialogDemo": {
+    "confirmAction": "Confirm Action",
+    "description": "Are you sure you want to proceed?"
+  },
+  "auth": {
+    "signInToYourAccount": "Sign in to your account",
+    "forgotPassword": "Forgot your password?",
+    "rememberMe": "Remember me",
+    "signIn": "Sign in",
+    "googleLogin": "Continue with Google",
+    "appleLogin": "Continue with Apple"
+  },
+  "usernamePlaceholder": "Enter your username",
+  "passwordPlaceholder": "Enter your password",
+  "emailPlaceholder": "Enter your email",
+  "searchPlaceholder": "Search...",
+  "openDialog": "Open Dialog",
+  "closeDialog": "Close Dialog",
+  "username": "Username",
+  "password": "Password",
+  "email": "Email",
+  "search": "Search",
+  "submit": "Submit",
+  "cancel": "Cancel",
+  "previous": "Previous",
+  "next": "Next",
+  "confirm": "Confirm"
+}

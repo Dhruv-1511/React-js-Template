@@ -1,0 +1,78 @@
+{
+  "messages": {
+    "email": "Email deve essere un indirizzo email valido",
+    "emailRequired": "Email è obbligatoria",
+    "password": "Password deve essere almeno 8 caratteri",
+    "passwordMin": "Password deve essere almeno 8 caratteri",
+    "passwordUppercase": "La password deve contenere almeno una lettera maiuscola",
+    "passwordLowercase": "La password deve contenere almeno una lettera minuscola",
+    "passwordNumber": "La password deve contenere almeno un numero",
+    "passwordSpecialChar": "La password deve contenere almeno un carattere speciale",
+    "passwordRequired": "La password è obbligatoria",
+    "loginSuccess": "Login riuscito!",
+    "loginFailed": "Login fallito"
+  },
+  "home": {
+    "title": "Benvenuto in React + shadcn/ui + Tailwind CSS",
+    "description": "Questa è una pagina di esempio realizzata con React 18.3.1 e Tailwind CSS 3.4.17. Utilizza componenti di shadcn/ui. Puoi scaricare e utilizzare i componenti di shadcn/ui di cui hai bisogno seguendo il link di riferimento qui sotto e integrarli nel tuo progetto.",
+    "description2": "Abbiamo aggiunto la localizzazione al progetto, permettendoti di visualizzare la stessa pagina in più lingue. Puoi anche aggiungere stringhe personalizzate, se necessario, nel file common.json situato nella cartella translations.",
+    "description3": "Abbiamo anche aggiunto un router e un processo di build iniziale.",
+    "link": "Collegamento"
+  },
+  "navbar": {
+    "home": "Home",
+    "commonTextDemo": "Demo CommonText",
+    "textFieldDemo": "Demo TextField",
+    "logout": "Logout"
+  },
+  "commonTextDemo": {
+    "title": "Esempi di Componente CommonText",
+    "basicExamples": "Esempi di Base",
+    "defaultText": "Testo Predefinito",
+    "coloredText": "Testo Colore",
+    "largeBoldText": "Testo Bold Grande",
+    "interactiveExamples": "Esempi Interattivi",
+    "clickableText": "Testo Interattivo",
+    "hoverableText": "Testo Hover",
+    "alignmentExamples": "Esempi di Allineamento",
+    "leftAlignedText": "Testo Allineato a Sinistra",
+    "rightAlignedText": "Testo Allineato a Destra",
+    "centerAlignedText": "Testo Allineato al Centro",
+    "lineClamping": "Troncamento delle Linee",
+    "lineClamp1": "Questo è un testo singolo riga che sarà troncato se è troppo lungo. Dimostra la funzione di troncamento delle linee.",
+    "lineClamp2": "Questo è un testo a due linee che sarà troncato se è troppo lungo. Dimostra la funzione di troncamento delle linee. Questo testo dovrebbe essere abbastanza lungo per mostrare l'effetto di troncamento.",
+    "cardExamples": "Esempi di Card",
+    "cardTitle": "Titolo della Card",
+    "cardDescription": "Questo è una descrizione della card che dimostra come il componente CommonText può essere utilizzato in un layout di card. Mostra la combinazione di differenti stili di testo e spaziatura."
+  },
+  "textFieldDemo": {
+    "title": "Demo TextField"
+  },
+  "dialogDemo": {
+    "confirmAction": "Conferma Azione",
+    "description": "Sei sicuro di voler procedere?"
+  },
+  "auth": {
+    "signInToYourAccount": "Accedi al tuo account",
+    "forgotPassword": "Hai dimenticato la password?",
+    "rememberMe": "Ricordami",
+    "signIn": "Accedi",
+    "googleLogin": "Continua con Google",
+    "appleLogin": "Continua con Apple"
+  },
+  "usernamePlaceholder": "Inserisci il tuo nome utente",
+  "passwordPlaceholder": "Inserisci la tua password",
+  "emailPlaceholder": "Inserisci la tua email",
+  "searchPlaceholder": "Cerca...",
+  "openDialog": "Apri Dialog",
+  "closeDialog": "Chiudi Dialog",
+  "username": "Nome utente",
+  "password": "Password",
+  "email": "E-mail",
+  "search": "Cerca",
+  "submit": "Invia",
+  "cancel": "Cancella",
+  "previous": "Precedente",
+  "next": "Successivo",
+  "confirm": "Conferma"
+}

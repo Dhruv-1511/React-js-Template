@@ -30,7 +30,7 @@ i18next.init({
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
-  <GoogleOAuthProvider clientId="205798191841-d8u770i3uo3fg3e67ocgulnsr1anv2eb.apps.googleusercontent.com">
+  <GoogleOAuthProvider clientId="test-205798191841-d8u770i3uo3fg3e67ocgulnsr1anv2eb.apps.googleusercontent.com">
     <I18nextProvider i18n={i18next}>
       <BrowserRouter basename={process.env.REACT_APP_HOME_PAGE}>
         <Provider store={store}>
